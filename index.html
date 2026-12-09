@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Parent's Choice</title><link rel="stylesheet" href="style.css"></head><body>
+<canvas id="c"></canvas>
+<div id="intro" class="scr"><div id="introTxt"></div><button id="skip">Skip ▸</button></div>
+<div id="menu" class="scr hide"><h1>THE PARENT'S CHOICE</h1><p class="sub">Every answer shapes a life.</p>
+<div class="glass col"><button id="bNew">✦ New Story</button><button id="bCont">▶ Continue</button><button class="snd" id="bSnd">🔊</button></div></div>
+<div id="setup" class="scr hide"><div class="glass col"><h2>Your child</h2>
+<div class="row"><button class="opt sel" data-g="boy">👦 Boy</button><button class="opt" data-g="girl">👧 Girl</button></div>
+<input id="nm" maxlength="14" placeholder="Child's name" autocomplete="off">
+<input id="co" maxlength="40" placeholder="Course they dream of (anything!)" autocomplete="off">
+<div id="err"></div><button id="bGo">Begin ▸</button><button id="bBack" class="ghost">Back</button></div></div>
+<div id="game" class="hide">
+<div id="top"><div id="stats"></div><div id="meta"><span id="chap"></span><div id="dots"></div><div id="prog"><i></i></div>
+<button class="snd" id="bSnd2">🔊</button><span id="rel"></span><button id="bJr" aria-label="Open parent dashboard">📊<span class="lbl"> Dashboard</span></button><button id="bPause">☰</button></div></div>
+<div id="dlg" class="glass"><div id="who"></div><div id="txt"></div><div id="ch"></div></div></div>
+<div id="pause" class="scr hide"><div class="glass col"><h2>Paused</h2><button id="pRes">Resume</button><button id="pSave">Save &amp; Main Menu</button><button id="pRe">Restart This Story</button></div></div>
+<div id="end" class="scr hide"></div>
+<div id="dash" class="scr hide" role="dialog" aria-modal="true" aria-label="Parent dashboard"></div><div id="jr" class="scr hide"></div><div id="toast"></div><div id="card" class="hide"></div><div id="fade"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script></body></html>
